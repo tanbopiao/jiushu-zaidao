@@ -2,6 +2,7 @@
 
 > 道统算子谱 · 治理层调度表 ｜ 宗源《九枢载道》归档落地
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 九枢为算子谱的治理层：九圣分职、互不僭越、闭环共生——天道稳态秩序的工程调度表。
 
 - **九职对榫**：伏羲·立序→天篆；女娲·自愈→nuwa；西王母·循环→恒证；玄女·衡准→圭臬；紫微·时序→天篆时序分册；太阴·载史→金匮；真武·镇煞→玄坛；羲和·甄别→金光；后土·定果→元证；东华·通达→axiomtrust/verifyone 英文桥。
@@ -35,3 +36,15 @@
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is jiushu-zaidao?**
+jiushu-zaidao · 九枢载道 (jiushu-zaidao) — 九枢为算子谱的治理层：九圣分职、互不僭越、闭环共生——天道稳态秩序的工程调度表。. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
